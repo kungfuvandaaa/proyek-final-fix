@@ -1,0 +1,345 @@
+{
+  "company": {
+    "name": "PT TIHAMA KAROMAH HARAMAIN",
+    "tagline": "Solusi Kesehatan Terintegrasi untuk Rumah Sakit Modern",
+    "address": "Jl. Manggis V No. 10, Kota Bogor, Jawa Barat",
+    "phone": "+62 813 8683 8008",
+    "email": "pttihamakaromahharamain@gmail.com",
+    "website": "www.tihamakaromahharamain.com",
+    "founded": 1997,
+    "founder": "Deni Andrianto",
+    "description": "Perusahaan yang bergerak di bidang pelayanan jasa dan produk kesehatan yang terintegrasi dengan pengalaman lebih dari 20 tahun dalam mengelola unit hemodialisa dan peralatan medis modern."
+  },
+  "kso_services": {
+    "hemodialysis": {
+      "name": "Hemodialysis (Cuci Darah)",
+      "code": "HD",
+      "description": "Layanan dialisis ginjal untuk pasien gagal ginjal kronis menggunakan mesin hemodialisis modern",
+      "bpjs_tariff_type_c": 893300,
+      "currency": "IDR",
+      "unit": "per sesi",
+      "sessions_per_week": 3,
+      "sessions_per_month": 12,
+      "sessions_per_year": 144,
+      "average_patients_per_month": 25,
+      "opex_components": {
+        "electricity": {
+          "name": "Listrik",
+          "monthly_cost": 15000000,
+          "description": "Biaya operasional mesin dialisis, water treatment, dan fasilitas pendukung"
+        },
+        "medical_services": {
+          "name": "Jasa Medis",
+          "monthly_cost": 45000000,
+          "description": "Gaji dokter spesialis nefrologi, perawat dialisis, dan tenaga medis lainnya"
+        },
+        "consumables": {
+          "name": "BHP (Bahan Habis Pakai)",
+          "monthly_cost": 75000000,
+          "description": "Dialyzer, filter, saline, obat-obatan, dan material consumable lainnya"
+        },
+        "maintenance": {
+          "name": "Pemeliharaan & Perbaikan",
+          "monthly_cost": 10000000,
+          "description": "Maintenance rutin mesin, spare parts, dan perbaikan peralatan"
+        }
+      },
+      "total_monthly_opex": 145000000,
+      "total_annual_opex": 1740000000,
+      "revenue_scenarios": {
+        "conservative": {
+          "monthly_patients": 20,
+          "sessions_per_patient_monthly": 12,
+          "monthly_revenue": 214795600,
+          "annual_revenue": 2577547200
+        },
+        "moderate": {
+          "monthly_patients": 25,
+          "sessions_per_patient_monthly": 12,
+          "monthly_revenue": 268494500,
+          "annual_revenue": 3221934000
+        },
+        "optimistic": {
+          "monthly_patients": 30,
+          "sessions_per_patient_monthly": 12,
+          "monthly_revenue": 322193400,
+          "annual_revenue": 3866320800
+        }
+      },
+      "profit_sharing": {
+        "tihama_percentage": 60,
+        "hospital_percentage": 40
+      }
+    },
+    "ct_scan_64": {
+      "name": "CT Scan 64 Slices",
+      "code": "CT64",
+      "description": "Pemeriksaan imaging dengan teknologi CT Scan 64 slice untuk diagnosis presisi tinggi",
+      "bpjs_tariff_type_c": 1404000,
+      "currency": "IDR",
+      "unit": "per pemeriksaan",
+      "examinations_per_month": 80,
+      "examinations_per_year": 960,
+      "average_daily_examinations": 3,
+      "opex_components": {
+        "electricity": {
+          "name": "Listrik",
+          "monthly_cost": 8000000,
+          "description": "Biaya operasional mesin CT Scan 64 slice dan sistem pendingin"
+        },
+        "medical_services": {
+          "name": "Jasa Medis",
+          "monthly_cost": 25000000,
+          "description": "Gaji radiolog, teknisi radiologi, dan tenaga medis pendukung"
+        },
+        "consumables": {
+          "name": "BHP (Bahan Habis Pakai)",
+          "monthly_cost": 32000000,
+          "description": "Kontras media, film, supplies, dan material consumable lainnya"
+        },
+        "maintenance": {
+          "name": "Pemeliharaan & Perbaikan",
+          "monthly_cost": 12000000,
+          "description": "Maintenance rutin mesin CT, spare parts, dan kalibrasi"
+        }
+      },
+      "total_monthly_opex": 77000000,
+      "total_annual_opex": 924000000,
+      "revenue_scenarios": {
+        "conservative": {
+          "monthly_examinations": 60,
+          "monthly_revenue": 84240000,
+          "annual_revenue": 1010880000
+        },
+        "moderate": {
+          "monthly_examinations": 80,
+          "monthly_revenue": 112320000,
+          "annual_revenue": 1347840000
+        },
+        "optimistic": {
+          "monthly_examinations": 100,
+          "monthly_revenue": 140400000,
+          "annual_revenue": 1684800000
+        }
+      },
+      "profit_sharing": {
+        "tihama_percentage": 60,
+        "hospital_percentage": 40
+      }
+    },
+    "c_arm_stationary": {
+      "name": "C-Arm Stationary",
+      "code": "CARM",
+      "description": "Sistem imaging fluoroskopi stasioner untuk prosedur intervensi dan ortopedi",
+      "bpjs_tariff_type_c": 1850000,
+      "currency": "IDR",
+      "unit": "per prosedur",
+      "procedures_per_month": 40,
+      "procedures_per_year": 480,
+      "average_daily_procedures": 2,
+      "opex_components": {
+        "electricity": {
+          "name": "Listrik",
+          "monthly_cost": 6000000,
+          "description": "Biaya operasional mesin C-Arm dan sistem pendukung"
+        },
+        "medical_services": {
+          "name": "Jasa Medis",
+          "monthly_cost": 20000000,
+          "description": "Gaji dokter spesialis intervensi, teknisi radiologi, dan tenaga medis"
+        },
+        "consumables": {
+          "name": "BHP (Bahan Habis Pakai)",
+          "monthly_cost": 24000000,
+          "description": "Kontras media, sterile supplies, dan material consumable lainnya"
+        },
+        "maintenance": {
+          "name": "Pemeliharaan & Perbaikan",
+          "monthly_cost": 10000000,
+          "description": "Maintenance rutin mesin C-Arm, spare parts, dan kalibrasi"
+        }
+      },
+      "total_monthly_opex": 60000000,
+      "total_annual_opex": 720000000,
+      "revenue_scenarios": {
+        "conservative": {
+          "monthly_procedures": 30,
+          "monthly_revenue": 55500000,
+          "annual_revenue": 666000000
+        },
+        "moderate": {
+          "monthly_procedures": 40,
+          "monthly_revenue": 74000000,
+          "annual_revenue": 888000000
+        },
+        "optimistic": {
+          "monthly_procedures": 50,
+          "monthly_revenue": 92500000,
+          "annual_revenue": 1110000000
+        }
+      },
+      "profit_sharing": {
+        "tihama_percentage": 60,
+        "hospital_percentage": 40
+      }
+    },
+    "eswl": {
+      "name": "ESWL (Extracorporeal Shock Wave Lithotripsy)",
+      "code": "ESWL",
+      "description": "Terapi gelombang kejut untuk pemecahan batu ginjal dan saluran kemih tanpa operasi",
+      "bpjs_tariff_type_c": 6137500,
+      "currency": "IDR",
+      "unit": "per terapi",
+      "therapies_per_month": 30,
+      "therapies_per_year": 360,
+      "average_daily_therapies": 1,
+      "opex_components": {
+        "electricity": {
+          "name": "Listrik",
+          "monthly_cost": 5000000,
+          "description": "Biaya operasional mesin ESWL dan sistem pendukung"
+        },
+        "medical_services": {
+          "name": "Jasa Medis",
+          "monthly_cost": 18000000,
+          "description": "Gaji dokter urologi, anestesiolog, dan tenaga medis pendukung"
+        },
+        "consumables": {
+          "name": "BHP (Bahan Habis Pakai)",
+          "monthly_cost": 20000000,
+          "description": "Gel coupling, obat anestesi, sterile supplies, dan material consumable"
+        },
+        "maintenance": {
+          "name": "Pemeliharaan & Perbaikan",
+          "monthly_cost": 8000000,
+          "description": "Maintenance rutin mesin ESWL, spare parts, dan kalibrasi"
+        }
+      },
+      "total_monthly_opex": 51000000,
+      "total_annual_opex": 612000000,
+      "revenue_scenarios": {
+        "conservative": {
+          "monthly_therapies": 20,
+          "monthly_revenue": 122750000,
+          "annual_revenue": 1473000000
+        },
+        "moderate": {
+          "monthly_therapies": 30,
+          "monthly_revenue": 184125000,
+          "annual_revenue": 2209500000
+        },
+        "optimistic": {
+          "monthly_therapies": 40,
+          "monthly_revenue": 245500000,
+          "annual_revenue": 2945000000
+        }
+      },
+      "profit_sharing": {
+        "tihama_percentage": 60,
+        "hospital_percentage": 40
+      }
+    }
+  },
+  "market_analysis": {
+    "framework": "PESTEL + SWOT",
+    "pestel": {
+      "political": {
+        "title": "Faktor Politik",
+        "points": [
+          "Kebijakan kesehatan nasional mendukung peningkatan kapasitas rumah sakit tipe C",
+          "Regulasi BPJS JKN memberikan kepastian pendapatan melalui tarif INA-CBG's yang terstandar",
+          "Dukungan pemerintah untuk modernisasi fasilitas kesehatan di daerah"
+        ]
+      },
+      "economic": {
+        "title": "Faktor Ekonomi",
+        "points": [
+          "Pertumbuhan ekonomi Indonesia mendorong peningkatan permintaan layanan kesehatan",
+          "Penetrasi asuransi kesehatan (BPJS) mencapai 70% populasi, memberikan stabilitas pendapatan",
+          "Biaya operasional peralatan medis yang tinggi membuat KSO menjadi model bisnis yang efisien"
+        ]
+      },
+      "social": {
+        "title": "Faktor Sosial",
+        "points": [
+          "Prevalensi penyakit ginjal kronis meningkat di Indonesia (3-5% populasi)",
+          "Kesadaran masyarakat akan pentingnya pemeriksaan kesehatan preventif meningkat",
+          "Preferensi masyarakat untuk mendapatkan layanan kesehatan berkualitas di rumah sakit terdekat"
+        ]
+      },
+      "technological": {
+        "title": "Faktor Teknologi",
+        "points": [
+          "Teknologi mesin dialisis, CT Scan 64 slice, C-Arm, dan ESWL terus berkembang dengan efisiensi lebih baik",
+          "Sistem manajemen rumah sakit terintegrasi memudahkan tracking dan billing",
+          "Telemedicine dan digital health menjadi trend yang mendukung operasional"
+        ]
+      },
+      "environmental": {
+        "title": "Faktor Lingkungan",
+        "points": [
+          "Pengelolaan limbah medis yang ketat sesuai regulasi lingkungan",
+          "Efisiensi energi menjadi pertimbangan dalam pemilihan peralatan medis modern",
+          "Komitmen terhadap sustainability dalam operasional rumah sakit"
+        ]
+      },
+      "legal": {
+        "title": "Faktor Hukum",
+        "points": [
+          "Regulasi Permenkes tentang standar pelayanan kesehatan dan akreditasi rumah sakit",
+          "Persyaratan lisensi dan sertifikasi untuk peralatan medis dan tenaga kesehatan",
+          "Perjanjian KSO harus sesuai dengan hukum perdata dan regulasi kesehatan yang berlaku"
+        ]
+      }
+    },
+    "swot": {
+      "strengths": [
+        "Pengalaman 20+ tahun dalam mengelola unit hemodialisa di berbagai rumah sakit",
+        "Track record sukses dengan RS Permata Cirebon (40 unit, kontrak 13 tahun)",
+        "Kemitraan strategis dengan PT Renalmed Tiara (anak perusahaan PT Kalbe Farma Tbk)",
+        "Tim medis dan teknis profesional yang bersertifikat dan berpengalaman",
+        "Model KSO yang transparan dengan perhitungan unit cost yang jelas",
+        "Dukungan berkelanjutan melalui pelatihan dan pendampingan staf"
+      ],
+      "weaknesses": [
+        "Fokus utama pada hemodialisa, ekspansi ke layanan lain masih relatif baru",
+        "Ketergantungan pada tarif BPJS yang dapat berubah sesuai kebijakan pemerintah",
+        "Skala operasional masih terbatas dibandingkan pemain korporat besar",
+        "Keterbatasan modal untuk ekspansi ke rumah sakit besar di kota-kota besar"
+      ],
+      "opportunities": [
+        "Permintaan tinggi untuk layanan dialisis dengan prevalensi PGK yang terus meningkat",
+        "Ekspansi ke layanan imaging (CT Scan, C-Arm) dan ESWL di rumah sakit tipe C",
+        "Pertumbuhan rumah sakit swasta dan tipe C yang membutuhkan mitra operasional",
+        "Peluang untuk menjadi provider terpercaya bagi jaringan rumah sakit multi-unit",
+        "Digitalisasi layanan kesehatan membuka peluang untuk efisiensi operasional"
+      ],
+      "threats": [
+        "Kompetisi dari pemain besar (Kalbe, Kimia Farma, rumah sakit korporat) yang memiliki modal lebih besar",
+        "Perubahan kebijakan BPJS yang dapat menurunkan tarif atau mengubah mekanisme pembayaran",
+        "Fluktuasi biaya operasional (listrik, bahan habis pakai) yang tidak terkontrol",
+        "Risiko operasional dari ketergantungan pada sumber daya manusia yang terlatih",
+        "Perubahan regulasi kesehatan yang dapat meningkatkan compliance cost"
+      ]
+    }
+  },
+  "roi_calculation_methodology": {
+    "description": "Metodologi perhitungan ROI menggunakan pendekatan payback period dan net present value",
+    "formula": {
+      "annual_revenue": "Tarif BPJS × Volume Pasien/Prosedur per Tahun",
+      "annual_opex": "Jumlah semua komponen OPEX per Tahun",
+      "annual_net_profit": "Annual Revenue - Annual OPEX",
+      "tihama_share": "Annual Net Profit × 60%",
+      "hospital_share": "Annual Net Profit × 40%",
+      "roi_percentage": "(Annual Net Profit / Total Investment) × 100%",
+      "payback_period_months": "(Total Investment / Monthly Net Profit) × 12"
+    },
+    "assumptions": {
+      "investment_period": "Year 1 (Initial Setup)",
+      "operational_period": "Year 1-5",
+      "inflation_rate": "3% per annum",
+      "discount_rate": "10% (for NPV calculation)",
+      "tax_rate": "0% (before tax calculation)"
+    }
+  }
+}
